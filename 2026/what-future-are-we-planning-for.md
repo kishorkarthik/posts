@@ -1,6 +1,10 @@
-# What Future Are We Planning For?
+---
+title: "What Future Are We Planning For?"
+slug: "what-future-are-we-planning-for"
+date: "2026-06"
+---
 
-*June 2026*
+# What Future Are We Planning For?
 
 Most of us have imagined a different version of ourselves one or five years from now—a life that somehow feels more complete than the one we are living today. We invest months, sometimes years, planning and working toward that future. Then, one day we look back and realize that despite all that effort, much of what feels different came from time passing rather than from the plan itself.
 
