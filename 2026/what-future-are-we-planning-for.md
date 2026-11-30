@@ -1,7 +1,7 @@
 ---
 title: "What Future Are We Planning For?"
 slug: "what-future-are-we-planning-for"
-date: "2026-06"
+date: "2026-07"
 description: "what more (or less) do you need to do to close the gap between your projected need or demand and your present status?"
 ---
 
