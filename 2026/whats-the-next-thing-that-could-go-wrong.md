@@ -10,8 +10,6 @@ tags:
     - Decision Making 
 ---
 
-# What's the Next Thing That Can Go Wrong?
-
 Lately, I’ve been paying closer attention to what happens right before I make a decision or when I'm working toward something.
 
 There’s often a subtle moment of hesitation. It isn't a dramatic crisis - just a quiet, familiar second guessing that asks: *What if this doesn't turn out the way I expect?*

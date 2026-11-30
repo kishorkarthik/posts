@@ -10,8 +10,6 @@ tags:
   - Guide
 ---
 
-# A Plain-English Guide to LLMs
-
 The first thing you need to understand when it comes to LLMs is **tokens**. Consider the phrase "dogs like cats". It consists of three words and 14 characters, including the blank spaces in between. A tokenizer might represent this phrase as three tokens, but tokens don't necessarily correspond to words. They can represent entire words, parts of words, punctuation, or even whitespace. One token generally corresponds to approximately four characters, although this is only a rough rule of thumb.
 
 You can experiment with a [tokenizer](https://platform.openai.com/tokenizer) to understand how a piece of text might be tokenized.
