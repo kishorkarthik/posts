@@ -1,6 +1,9 @@
-# What Future Are We Planning For?
-
-*June 2026*
+---
+title: "What Future Are We Planning For?"
+slug: "what-future-are-we-planning-for"
+date: "2026-07"
+description: "what more (or less) do you need to do to close the gap between your projected need or demand and your present status?"
+---
 
 Most of us have imagined a different version of ourselves one or five years from now—a life that somehow feels more complete than the one we are living today. We invest months, sometimes years, planning and working toward that future. Then, one day we look back and realize that despite all that effort, much of what feels different came from time passing rather than from the plan itself.
 

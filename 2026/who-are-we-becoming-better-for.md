@@ -1,6 +1,9 @@
-# Who Are We Becoming Better For?
-
-*June 2026*
+---
+title: "Who Are We Becoming Better For?"
+slug: "who-are-we-becoming-better-for"
+date: "2026-06"
+description: "The broadest and most reliable anchor for long-term decision-making in life."
+---
 
 One of the things about growing up is staying grounded while life keeps throwing bricks at you. To get ahead in life, I guess, it's not enough just to have the drive to become better. Because better itself is subject to relativity.
 
